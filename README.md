@@ -3,7 +3,8 @@ Deep learning to estimate recombination rates using ReLERNN
 
 
 worked on from 11/05/26 to 28/07/26 by Nivedha Baskaran
-A run is currently being executed in workspace7 (as of 27/07/2026), I have been primarily working in workspace9
+A run is currently being executed in workspace7 (as of 27/07/2026), I have been primarily working in workspace9.
+The codes in this repository can be found at /kingdoms/gev/workspace9/nbaskara/ReLERNN_pipeline/ as well, with some changes
 
 ## 1. Select Pool-seq data:
    - The pipeline starts from a fastq input - assuming paired-end sequencing was done
