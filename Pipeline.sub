@@ -7,7 +7,8 @@ log                = out/ReLERNN_$(Cluster).log
 
 request_cpus       = 20
 request_gpus       = 1
-request_memory     = 25G
+request_memory     = 35G
+#NOTE: The memory requirement for the current run in workspace7, with all recommended values, is using more memory than I thought, so the request_memory parameter will need to be updated)
 
 requirements       = (TARGET.Machine == "gpuclust02.bioclust.biologie.ens.fr")
 
