@@ -1,5 +1,5 @@
-InitialDir         = /kingdoms/gev/workspace9/nbaskara/pool_seq_data/
-executable         = /kingdoms/gev/workspace9/nbaskara/pool_seq_data/fastq_to_pool.sh
+InitialDir         = /kingdoms/gev/workspace9/nbaskara/ReLERNN_pipeline/
+executable         = /kingdoms/gev/workspace9/nbaskara/ReLERNN_pipeline/fastq_to_pool.sh
 
 output             = out/fastq_to_pool_$(Cluster).stdout
 error              = out/fastq_to_pool_$(Cluster).stderr
