@@ -1,9 +1,9 @@
 executable         = /kingdoms/gev/workspace9/nbaskara/ReLERNN_pipeline/plot.sh
 InitialDir         = /kingdoms/gev/workspace9/nbaskara/ReLERNN_pipeline/
 
-output             = out/plot$(Cluster).stdout
-error              = out/plot$(Cluster).stderr
-log                = out/plot$(Cluster).log  
+output             = out/plot_$(Cluster).stdout
+error              = out/plot_$(Cluster).stderr
+log                = out/plot_$(Cluster).log  
 
 request_cpus       = 1
 
