@@ -1,15 +1,14 @@
-executable         = /kingdoms/gev/workspace9/nbaskara/pool_seq_data/combine.sh
-InitialDir         = /kingdoms/gev/workspace9/nbaskara/pool_seq_data/
+executable         = /kingdoms/gev/workspace9/nbaskara/ReLERNN_pipeline/combine.sh
+InitialDir         = /kingdoms/gev/workspace9/nbaskara/ReLERNN_pipeline/
 
 output             = out/combine$(Cluster).stdout
 error              = out/combine$(Cluster).stderr
 log                = out/combine$(Cluster).log  
 
 request_cpus       = 1
-request_gpus       = 1
 
 accounting_group   = ShortJob
-concurrency_limits = nbaskara_limit:20, gpus_gev:$(request_gpus)
+concurrency_limits = nbaskara_limit:20
 
 getenv             = true
 
